@@ -24,4 +24,5 @@ După compilare, rulează:
 
 Autor
 -----
-Numele elevului / autorului: (completă aici)
+Rotaru Ștefan
+Brihac Casian Daniel
